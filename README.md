@@ -9,7 +9,7 @@
 ---
 
 ### 🧑‍💻 About Me
-- 🎓 First-year Computer Science & Engineering student at **Chandigarh Group of Colleges (CGC), Landran**.
+- 🎓 First-year Computer Science & Engineering student
 - 🤖 Building simulation and automation workflows with **ROS 2**, **MuJoCo**, and **Python**.
 - 🔐 Practicing offensive & defensive security fundamentals via **picoCTF** and the **Google Cloud Cybersecurity** track.
 - 🌱 Actively contributing to open-source Python tooling and competing in national AI & robotics hackathons.
